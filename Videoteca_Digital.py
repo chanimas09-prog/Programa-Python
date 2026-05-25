@@ -11,3 +11,14 @@ videoteca = [
     ["Frozen", 2013, 8, "Animacion"],
     ["Avengers Endgame", 2019, 10, "Accion"]
 ]
+
+# Mostrar peliculas
+print("VIDEOTECA DIGITAL\n")
+
+for pelicula in videoteca:
+    print("Titulo:", pelicula[0])
+    print("Año:", pelicula[1])
+    print("Calificacion:", pelicula[2])
+    print("Genero:", pelicula[3])
+    print("------------------------")
+    
