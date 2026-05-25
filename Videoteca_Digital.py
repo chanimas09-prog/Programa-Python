@@ -37,3 +37,7 @@ año_limite = 2015
 print("\nCondiciones de busqueda:")
 print("Calificacion minima:", calificacion_minima)
 print("Año limite:", año_limite)    
+
+# Resultado final
+resultado = contar_titulos(videoteca, calificacion_minima, año_limite)
+print("\nCantidad de titulos que cumplen los criterios:", resultado)
