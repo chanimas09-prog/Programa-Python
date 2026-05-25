@@ -1,0 +1,13 @@
+# Matriz de peliculas
+videoteca = [
+    ["Inception", 2010, 9, "Ciencia Ficcion"],
+    ["Avatar", 2009, 8, "Accion"],
+    ["Interstellar", 2014, 10, "Ciencia Ficcion"],
+    ["Titanic", 1997, 8, "Drama"],
+    ["Joker", 2019, 9, "Drama"],
+    ["Encanto", 2021, 8, "Animacion"],
+    ["The Batman", 2022, 9, "Accion"],
+    ["Coco", 2017, 9, "Animacion"],
+    ["Frozen", 2013, 8, "Animacion"],
+    ["Avengers Endgame", 2019, 10, "Accion"]
+]
