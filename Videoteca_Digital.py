@@ -23,10 +23,17 @@ for pelicula in videoteca:
     print("------------------------")
     
 # Funcion para contar peliculas
-def contar_titulos(matriz, calificacion_minima, anio_limite):
+def contar_titulos(matriz, calificacion_minima, año_limite):
     contador = 0
     for pelicula in matriz:
-        if pelicula[2] >= calificacion_minima and pelicula[1] >= anio_limite:
+        if pelicula[2] >= calificacion_minima and pelicula[1] >= año_limite:
             contador = contador + 1
     return contador
     
+# Condiciones
+calificacion_minima = 8
+año_limite = 2015
+
+print("\nCondiciones de busqueda:")
+print("Calificacion minima:", calificacion_minima)
+print("Año limite:", año_limite)    
