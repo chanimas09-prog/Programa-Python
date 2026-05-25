@@ -22,3 +22,11 @@ for pelicula in videoteca:
     print("Genero:", pelicula[3])
     print("------------------------")
     
+# Funcion para contar peliculas
+def contar_titulos(matriz, calificacion_minima, anio_limite):
+    contador = 0
+    for pelicula in matriz:
+        if pelicula[2] >= calificacion_minima and pelicula[1] >= anio_limite:
+            contador = contador + 1
+    return contador
+    
